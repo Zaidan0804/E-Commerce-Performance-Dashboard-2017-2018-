@@ -1,1 +1,1 @@
-﻿https://<nama-app>.streamlit.app/
+https://3d6ovisqqtambps3tjmixn.streamlit.app
