@@ -11,7 +11,7 @@ st.set_page_config(
 BASE_DIR = Path(__file__).resolve().parent.parent
 DATA_PATH = BASE_DIR / "data" / "main_data.csv"
 if not DATA_PATH.exists():
-    DATA_PATH = Path(__file__).resolve().parent / "data" / "main_data.csv"
+    DATA_PATH = Path(__file__).resolve().parent / "main_data.csv"
 
 
 @st.cache_data
